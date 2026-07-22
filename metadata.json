@@ -1,0 +1,6 @@
+{
+  "name": "Elbhaar Friseur",
+  "description": "Premium Hair Salon Hamburg-Eimsbüttel. Professional hair styling, coloring, highlights and personal consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
